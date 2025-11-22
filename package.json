@@ -1,0 +1,19 @@
+{
+  "name": "chatbot-instagram",
+  "version": "1.0.0",
+  "description": "Chatbot para atención al cliente usando Supabase y webhooks",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test:webhook": "node testWebhookAuto.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.84.0",
+    "body-parser": "^2.2.0",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0"
+  }
+}
